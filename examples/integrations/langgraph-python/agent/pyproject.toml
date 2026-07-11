@@ -6,7 +6,7 @@ requires-python = ">=3.12"
 dependencies = [
   "langchain==1.2.15",
   "langgraph==1.1.6",
-  "langsmith==0.7.33",
+  "langsmith==0.8.18",
   "openai==1.109.1",
   "fastapi>=0.115.5,<1.0.0",
   "uvicorn>=0.29.0,<1.0.0",
@@ -16,7 +16,7 @@ dependencies = [
   "copilotkit==0.1.94",
   "ag-ui-protocol==0.1.18",
   "langgraph-api==0.7.101",
-  "pip>=26.0.1",
-  "langchain-anthropic==1.4.1",
+  "pip>=26.1.2",
+  "langchain-anthropic==1.4.8",
 ]
 
