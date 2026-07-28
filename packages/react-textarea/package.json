@@ -83,7 +83,7 @@
     "@types/react-syntax-highlighter": "^15.5.7",
     "autoprefixer": "^10.4.24",
     "eslint": "^8.56.0",
-    "postcss": "^8.4.20",
+    "postcss": "^8.5.18",
     "postcss-prefix-selector": "^1.16.1",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
